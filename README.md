@@ -39,9 +39,8 @@ Tools and platforms for generating text, code, media, and structured content.
 - [Anthropic Claude](https://www.anthropic.com/) — AI model for long-form content generation and reasoning tasks.
 - [Cohere](https://cohere.com/) — Platform for text generation, embeddings, and classification.
 - [Hugging Face Transformers](https://github.com/huggingface/transformers) — Library for running and fine-tuning language models.
-- [Replicate](https://replicate.com/) — Platform for running and deploying AI models via API.
-
 - [Kling AI](https://kling.ai/dev) — Video and image generation API, CLI, and OAuth 2.1 MCP server for automated multimodal content pipelines.
+- [Replicate](https://replicate.com/) — Platform for running and deploying AI models via API.
 
 ## Transformation & Enrichment
 
