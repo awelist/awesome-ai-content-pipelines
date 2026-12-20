@@ -70,6 +70,7 @@ Tools for scheduling, coordinating, and scaling content workflows.
 - [Prefect](https://github.com/PrefectHQ/prefect) — Modern workflow orchestration system for data and AI pipelines.
 - [Dagster](https://github.com/dagster-io/dagster) — Data orchestrator for building observable pipelines.
 - [n8n](https://github.com/n8n-io/n8n) — Workflow automation tool for integrating APIs and services.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Zapier](https://zapier.com/) — Automation platform for connecting apps and triggering workflows.
 
 ## Publishing & Distribution
