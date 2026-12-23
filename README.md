@@ -101,6 +101,7 @@ Sources and datasets used to feed and train content pipelines.
 - [Project Gutenberg](https://www.gutenberg.org/) — Public domain books and texts.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) — Repository of datasets across domains.
 - [OpenWebText](https://skylion007.github.io/OpenWebTextCorpus/) — Open dataset for training language models.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) – Free live crypto news wire ranked by market impact with search, topic pages, RSS, a daily AI digest, trading Signals, and a keyless MCP server ([docs](https://www.mooncatcherwire.com/agents/)).
 
 ## Related Awesome Lists
 
