@@ -71,6 +71,7 @@ Tools for scheduling, coordinating, and scaling content workflows.
 - [Dagster](https://github.com/dagster-io/dagster) — Data orchestrator for building observable pipelines.
 - [n8n](https://github.com/n8n-io/n8n) — Workflow automation tool for integrating APIs and services.
 - [Zapier](https://zapier.com/) — Automation platform for connecting apps and triggering workflows.
+- [Autotouch AI](https://www.autotouch.ai/) — AI-first B2B sales engagement and outbound pipeline platform with Research Tables, 5-provider enrichment, human-in-the-loop outreach approval, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 ## Publishing & Distribution
 
