@@ -71,6 +71,7 @@ Tools for scheduling, coordinating, and scaling content workflows.
 - [Dagster](https://github.com/dagster-io/dagster) — Data orchestrator for building observable pipelines.
 - [n8n](https://github.com/n8n-io/n8n) — Workflow automation tool for integrating APIs and services.
 - [Zapier](https://zapier.com/) — Automation platform for connecting apps and triggering workflows.
+- [Taskade](https://www.taskade.com/) — Workspace for projects, AI agents, and automations.
 
 ## Publishing & Distribution
 
