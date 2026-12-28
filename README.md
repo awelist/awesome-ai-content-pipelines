@@ -81,6 +81,7 @@ Platforms and tools for delivering content across channels.
 - [Substack](https://substack.com/) — Newsletter publishing platform with built-in monetization.
 - [Medium](https://medium.com/) — Publishing platform for articles and thought leadership.
 - [Buffer](https://buffer.com/) — Social media scheduling and distribution tool.
+- [Sofia](https://www.sofia-post.com/en) — AI-assisted social publishing tool for drafting captions from photos and scheduling approved posts across networks.
 
 ## Evaluation & Quality Control
 
